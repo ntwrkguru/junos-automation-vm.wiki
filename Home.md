@@ -17,13 +17,13 @@ The purpose of this VM is to provide an environment to learn Junos Automation. A
 The VM is hosted on Google Drive as it exceeds the filesize limits of Github. Download it [here](http://goo.gl/hDcHLB).
 
 ## Installation
-View the [wiki](https://github.com/ntwrkguru/junos-automation-vm/wiki)
+View the [[Installation|installation]] page.
 
 # Usage
 ## Login Credentials
-Username: automation
-Password: automation
-sudo pw: automation
+* Username: automation
+* Password: automation
+* sudo pw: automation
 
 ## JSNAP
 Junos Snapshot Administrator is installed and accessible from the home directory.
