@@ -1,32 +1,47 @@
-# Installation
-### Common to all desktop applications
+# Overview
+The purpose of this VM is to provide an environment to learn Junos Automation. All the hard work has been done. This VM is a stripped down version of Ubuntu running a very minimal LXDE and the Perl and Python tools from Juniper's github. All the dependencies for all of the libraries have been resolved. It's ready to start coding!
 
-1. Download the [ZIP file](http://goo.gl/hDcHLB)
-2. Extract the ZIP somewhere you will remember
+# Features
+* Ubuntu 14.04.01 with LXDE
+* Eclipse with SLAX plugin
+* JUISE
+* JSNAP
+* Perl 5.18.2 with perl-netconf
+* Python 2.7.6 with python-netconf
+* Python Py EZ-NC
+* Local copy of Junoscriptorium
+* git
 
-### VMWare Player
-_You can download VMWare Player free of charge [here](https://my.vmware.com/web/vmware/downloads)._
+# Getting Started
+## Download
+The VM is hosted on Google Drive as it exceeds the filesize limits of Github. Download it [here](http://goo.gl/hDcHLB).
 
-1. Start VMWare Player
-2. Click "Open a Virtual Machine" and follow the wizard selecting the AutomationVM.vmx file extracted
-3. Once installed, click "Play virtual machine"
+## Installation
+View the [wiki](https://github.com/ntwrkguru/junos-automation-vm/wiki)
 
-### VMWare Fusion (Mac)
+# Usage
+## Login Credentials
+Username: automation
+Password: automation
+sudo pw: automation
 
-1. Start Fusion
-2. From the Fusion menu bar, click File > Open (or Open and Run).
-3. Browse to the location of the AutomationVM.VMX file and click Open.
+## JSNAP
+Junos Snapshot Administrator is installed and accessible from the home directory.
+./jsnap
 
-### VirtualBox
+## JUISE
+JUISE is installed and can be invoked by running the command 'juise'.
 
-1. Start VirtualBox
-2. Click New
- 1. Provide a name for your VM in the Name field
- 2. Choose Linux in the Type field
- 3. Choose Ubuntu (32-bit) in the Version field
-3. In the next screen, select 1024 MB on the memory slection window
-4. In the next screen, choose "Use an existing virtual hard drive"
- 1. Browse to the unzipped VM folder
- 2. Select the AutomationVM.vmdk file
- 3. Click OK
-5. Double-click the newly created VM to start.
+## Junoscriptorium
+A copy of the Junoscriptorium is located in the home directory. /home/automation/Junoscriptorium/ To refresh the library copy and paste this in the shell or a terminal window:
+`cd ~.source && git pull https://github.com/Juniper/junoscriptorium.git`
+
+# References
+
+* juise
+* libslax
+* Junos PyEZ
+* Junoscriptorium
+
+# Support
+Use the [issues tab](https://github.com/ntwrkguru/junos-automation-vm/issues) or reach me on [Twitter](https://twitter.com/ntwrkguru).
