@@ -26,11 +26,10 @@ View the [[Installation|installation]] page.
 * sudo pw: automation
 
 ## JSNAP
-Junos Snapshot Administrator is installed and accessible from the home directory.
-./jsnap
+Junos Snapshot Administrator is installed and accessible from the home directory bu running the command `jsnap`.
 
 ## JUISE
-JUISE is installed and can be invoked by running the command 'juise'.
+JUISE is installed and can be invoked by running the command `juise`.
 
 ## Junoscriptorium
 A copy of the Junoscriptorium is located in the home directory. /home/automation/Junoscriptorium/ To refresh the library copy and paste this in the shell or a terminal window:
@@ -38,10 +37,13 @@ A copy of the Junoscriptorium is located in the home directory. /home/automation
 
 # References
 
-* juise
-* libslax
-* Junos PyEZ
-* Junoscriptorium
+* [juise](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/JUISE)
+* [JSNAP](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_Snapshot_Administrator)
+* [libslax](https://github.com/Juniper/libslax)
+* [Junos PyEZ](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_PyEZ)
+* Junoscriptorium](https://github.com/Juniper/junoscriptorium)
+* [Python](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Python)
+* [Perl](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Perl)
 
 # Support
-Use the [issues tab](https://github.com/ntwrkguru/junos-automation-vm/issues) or reach me on [Twitter](https://twitter.com/ntwrkguru).
+Use the [issues tab](https://github.com/ntwrkguru/junos-automation-vm/issues).
