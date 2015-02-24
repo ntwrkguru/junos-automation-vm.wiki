@@ -41,7 +41,7 @@ A copy of the Junoscriptorium is located in the home directory. /home/automation
 * [JSNAP](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_Snapshot_Administrator)
 * [libslax](https://github.com/Juniper/libslax)
 * [Junos PyEZ](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_PyEZ)
-* Junoscriptorium](https://github.com/Juniper/junoscriptorium)
+* [Junoscriptorium](https://github.com/Juniper/junoscriptorium)
 * [Python](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Python)
 * [Perl](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Perl)
 
