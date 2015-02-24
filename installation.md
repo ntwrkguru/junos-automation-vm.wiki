@@ -1,23 +1,22 @@
-# Installation
-### Common to all desktop applications
+## Common to all desktop applications
 
 1. Download the [ZIP file](http://goo.gl/hDcHLB)
 2. Extract the ZIP somewhere you will remember
 
-### VMWare Player
+## VMWare Player
 _You can download VMWare Player free of charge [here](https://my.vmware.com/web/vmware/downloads)._
 
 1. Start VMWare Player
 2. Click "Open a Virtual Machine" and follow the wizard selecting the AutomationVM.vmx file extracted
 3. Once installed, click "Play virtual machine"
 
-### VMWare Fusion (Mac)
+## VMWare Fusion (Mac)
 
 1. Start Fusion
 2. From the Fusion menu bar, click File > Open (or Open and Run).
 3. Browse to the location of the AutomationVM.VMX file and click Open.
 
-### VirtualBox
+## VirtualBox
 
 1. Start VirtualBox
 2. Click New
