@@ -21,12 +21,12 @@ _You can download VMWare Player free of charge [here](https://my.vmware.com/web/
 
 1. Start VirtualBox
 2. Click New
-  1. Provide a name for your VM in the Name field
-  2. Choose Linux in the Type field
-  3. Choose Ubuntu (32-bit) in the Version field
+ 1. Provide a name for your VM in the Name field
+ 2. Choose Linux in the Type field
+ 3. Choose Ubuntu (32-bit) in the Version field
 3. In the next screen, select 1024 MB on the memory slection window
 4. In the next screen, choose "Use an existing virtual hard drive"
-  1. Browse to the unzipped VM folder
-  2. Select the AutomationVM.vmdk file
-  3. Click OK
+ 1. Browse to the unzipped VM folder
+ 2. Select the AutomationVM.vmdk file
+ 3. Click OK
 5. Double-click the newly created VM to start.
