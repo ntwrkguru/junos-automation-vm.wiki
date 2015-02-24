@@ -26,9 +26,7 @@ _You can download VMWare Player free of charge [here](https://my.vmware.com/web/
   3. Choose Ubuntu (32-bit) in the Version field
 3. In the next screen, select 1024 MB on the memory slection window
 4. In the next screen, choose "Use an existing virtual hard drive"
-
-    Browse to the unzipped VM folder
-    Select the AutomationVM.vmdk file
-    Click OK
-
-Double-click the newly created VM to start.
+  1. Browse to the unzipped VM folder
+  2. Select the AutomationVM.vmdk file
+  3. Click OK
+5. Double-click the newly created VM to start.
