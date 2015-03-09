@@ -25,6 +25,13 @@ View the [[Installation|installation]] page.
 * Password: automation
 * sudo pw: automation
 
+## SLAX project in Eclipse
+
+1. Open Eclipse by clicking Start > Programming > Eclipse
+2. Create a new project by clicking File > New > Other (or Ctrl+N)
+3. Scroll down and expand SLAX Script Template Wizards
+4. Click SLAX Script Template and follow the prompts
+
 ## JUISE
 JUISE is installed and can be invoked by running the command `juise`.
 
