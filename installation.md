@@ -29,3 +29,11 @@ _You can download VMWare Player free of charge [here](https://my.vmware.com/web/
  2. Select the AutomationVM.vmdk file
  3. Click OK
 5. Double-click the newly created VM to start.
+
+## VMWare Workstation
+
+1. Start VMWare Workstation
+2. Click on “Open a Virtual Machine” (or go to File -> Open…) and select the Automation VM you’ve just downloaded
+3. The new VM will appear in your list of virtual machines as “Ubuntu” - you may want to rename that to “Automation VM” or something alike.
+4. Click on the newly installed VM at the left, and then click on “Power on this virtual machine”
+ 
