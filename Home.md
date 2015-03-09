@@ -25,11 +25,18 @@ View the [[Installation|installation]] page.
 * Password: automation
 * sudo pw: automation
 
+## JUISE
+JUISE is installed and can be invoked by running the command `juise`.
+
 ## JSNAP
 Junos Snapshot Administrator is installed and accessible from the home directory bu running the command `jsnap`.
 
-## JUISE
-JUISE is installed and can be invoked by running the command `juise`.
+## PyEZ
+To use PyEZ, be sure to enable netconf ssh on the devices you wish to interact with:
+
+`set system services netconf ssh`
+
+Additionally, for Junos security devices, be sure you allow netconf to the zone.
 
 ## Junoscriptorium
 A copy of the Junoscriptorium is located in the home directory. /home/automation/Junoscriptorium/ To refresh the library copy and paste this in the shell or a terminal window:
