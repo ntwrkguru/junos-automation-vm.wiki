@@ -9,6 +9,7 @@ The purpose of this VM is to provide an environment to learn Junos Automation. A
 * Perl 5.18.2 with perl-netconf
 * Python 2.7.6 with python-netconf
 * Python Py EZ-NC
+* Python SpaceEZ
 * Local copy of Junoscriptorium
 * git
 
@@ -45,6 +46,9 @@ To use PyEZ, be sure to enable netconf ssh on the devices you wish to interact w
 
 Additionally, for Junos security devices, be sure you allow netconf to the zone.
 
+## SpaceEZ
+See usage information [https://github.com/Juniper/py-space-platform/wiki](here).
+
 ## Junoscriptorium
 A copy of the Junoscriptorium is located in the home directory. /home/automation/Junoscriptorium/ To refresh the library copy and paste this in the shell or a terminal window:
 `cd ~.source && git pull https://github.com/Juniper/junoscriptorium.git`
@@ -52,7 +56,7 @@ A copy of the Junoscriptorium is located in the home directory. /home/automation
 # References
 
 * [juise](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/JUISE)
-* [JSNAP](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_Snapshot_Administrator)
+* [JSNAP](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference)/Junos_Snapshot_Administrator)
 * [libslax](https://github.com/Juniper/libslax)
 * [Junos PyEZ](https://techwiki.juniper.net/Automation_Scripting/010_Getting_Started_and_Reference/Junos_PyEZ)
 * [Junoscriptorium](https://github.com/Juniper/junoscriptorium)
