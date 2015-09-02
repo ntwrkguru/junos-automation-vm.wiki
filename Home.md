@@ -12,6 +12,7 @@ The purpose of this VM is to provide an environment to learn Junos Automation. A
 * Python SpaceEZ
 * Local copy of Junoscriptorium
 * git
+* Virtual Machine Manager with a vMX instance pre-configured with 3 logical systems (R1, R2, R3)
 
 # Getting Started
 ## Download
@@ -25,6 +26,9 @@ View the [[Installation|installation]] page.
 * Username: automation
 * Password: automation
 * sudo pw: automation
+## vMX Credentials
+* Username: automation
+* Password: automation1
 
 ## SLAX project in Eclipse
 
