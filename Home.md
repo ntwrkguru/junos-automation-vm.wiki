@@ -26,6 +26,7 @@ View the [[Installation|installation]] page.
 * Username: automation
 * Password: automation
 * sudo pw: automation
+
 ## vMX Credentials
 * Username: automation
 * Password: automation1
